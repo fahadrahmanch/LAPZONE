@@ -8,7 +8,8 @@ passport.use(new GoogleStrategy({
     // callbackURL:'http://localhost:3000/auth/google/callback'
     // callbackURL: 'https://lapzone.fahadrahman.shop/auth/google/callback'
     // callbackURL: "http://lapzone.typegrid.in/auth/google/callback"
-    callbackURL:process.env.callbackURL
+    
+callbackURL: process.env.callbackURL || "https://lapzone.typegrid.in/auth/google/callback",
 },
     async (accesToken, refreshToke, profile, done) => {
         try {
